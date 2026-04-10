@@ -20,6 +20,8 @@ class MateriaActivity : AppCompatActivity() {
         val materia = intent.getStringExtra("materia_nome") ?: "Matéria"
         binding.txtTitulo.text = materia
 
+        binding.btnBack.setOnClickListener { finish() }
+
         val prefs = getSharedPreferences("planner", Context.MODE_PRIVATE)
 
         // Restaurar estado
@@ -51,3 +53,4 @@ class MateriaActivity : AppCompatActivity() {
         Toast.makeText(this, "Progresso salvo!", Toast.LENGTH_SHORT).show()
     }
 }
+

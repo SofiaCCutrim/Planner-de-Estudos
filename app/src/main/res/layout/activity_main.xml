@@ -1,142 +1,198 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:orientation="vertical"
-    android:padding="16dp"
+    android:padding="20dp"
+    android:background="#F8F9FA"
     android:layout_width="match_parent"
     android:layout_height="match_parent">
 
     <TextView
         android:text="Planner de Estudos"
-        android:textSize="24sp"
-        android:textStyle="bold"
+        android:textSize="28sp"
+        android:textColor="#212529"
+        android:fontFamily="sans-serif-black"
         android:layout_width="wrap_content"
-        android:layout_height="wrap_content"/>
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"/>
 
-    <!-- Barra horizontal de disciplinas -->
+    <TextView
+        android:text="Acompanhe seu progresso diário"
+        android:textSize="14sp"
+        android:textColor="#6C757D"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="24dp"/>
+
     <HorizontalScrollView
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginTop="16dp">
+        android:scrollbars="none">
 
         <LinearLayout
             android:orientation="horizontal"
             android:layout_width="wrap_content"
-            android:layout_height="wrap_content">
+            android:layout_height="wrap_content"
+            android:divider="@android:drawable/divider_horizontal_bright"
+            android:showDividers="middle">
 
             <Button
                 android:id="@+id/btnMatematica"
                 android:text="Matemática"
+                style="@style/Widget.MaterialComponents.Button.TextButton"
+                android:backgroundTint="#E9ECEF"
+                android:textColor="#495057"
+                android:layout_marginEnd="8dp"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"/>
 
             <Button
                 android:id="@+id/btnHistoria"
                 android:text="História"
+                style="@style/Widget.MaterialComponents.Button.TextButton"
+                android:backgroundTint="#E9ECEF"
+                android:textColor="#495057"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"/>
         </LinearLayout>
     </HorizontalScrollView>
 
-    <!-- Lista vertical -->
     <ScrollView
         android:layout_width="match_parent"
-        android:layout_height="60dp"
-        android:layout_marginTop="16dp">
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:scrollbars="none">
 
         <LinearLayout
             android:orientation="vertical"
             android:layout_width="match_parent"
             android:layout_height="wrap_content">
 
-            <!-- Matéria 1 -->
-            <LinearLayout
+            <com.google.android.material.card.MaterialCardView
                 android:id="@+id/cardMatematica"
-                android:orientation="horizontal"
-                android:padding="10dp"
                 android:layout_width="match_parent"
-                android:layout_height="wrap_content">
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="12dp"
+                app:cardElevation="2dp"
+                app:cardUseCompatPadding="true"
+                android:layout_marginBottom="8dp">
 
-                <ImageView
-                    android:src="@android:drawable/ic_menu_edit"
-                    android:layout_width="40dp"
-                    android:layout_height="40dp"/>
+                <LinearLayout
+                    android:orientation="horizontal"
+                    android:padding="16dp"
+                    android:gravity="center_vertical"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
 
-                <TextView
-                    android:text="Matemática"
-                    android:textSize="18sp"
-                    android:layout_marginStart="10dp"
-                    android:layout_weight="1"
-                    android:layout_width="0dp"
-                    android:layout_height="wrap_content"/>
+                    <ImageView
+                        android:src="@android:drawable/ic_menu_edit"
+                        app:tint="#5E35B1"
+                        android:layout_width="32dp"
+                        android:layout_height="32dp"/>
 
-                <!-- PORCENTAGEM -->
-                <TextView
-                    android:id="@+id/txtMatematicaProgress"
-                    android:text="0%"
-                    android:textStyle="bold"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"/>
+                    <TextView
+                        android:text="Matemática"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:textColor="#343A40"
+                        android:layout_marginStart="16dp"
+                        android:layout_weight="1"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"/>
 
-            </LinearLayout>
+                    <TextView
+                        android:id="@+id/txtMatematicaProgress"
+                        android:text="0%"
+                        android:textColor="#5E35B1"
+                        android:textStyle="bold"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
 
-            <!-- Matéria 2 -->
-            <LinearLayout
+            <com.google.android.material.card.MaterialCardView
                 android:id="@+id/cardHistoria"
-                android:orientation="horizontal"
-                android:padding="10dp"
                 android:layout_width="match_parent"
-                android:layout_height="wrap_content">
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="12dp"
+                app:cardElevation="2dp"
+                app:cardUseCompatPadding="true"
+                android:layout_marginBottom="8dp">
 
-                <ImageView
-                    android:src="@android:drawable/ic_menu_info_details"
-                    android:layout_width="40dp"
-                    android:layout_height="40dp"/>
+                <LinearLayout
+                    android:orientation="horizontal"
+                    android:padding="16dp"
+                    android:gravity="center_vertical"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
 
-                <TextView
-                    android:text="História"
-                    android:textSize="18sp"
-                    android:layout_marginStart="10dp"
-                    android:layout_weight="1"
-                    android:layout_width="0dp"
-                    android:layout_height="wrap_content"/>
+                    <ImageView
+                        android:src="@android:drawable/ic_menu_info_details"
+                        app:tint="#1E88E5"
+                        android:layout_width="32dp"
+                        android:layout_height="32dp"/>
 
-                <TextView
-                    android:id="@+id/txtHistoriaProgress"
-                    android:text="0%"
-                    android:textStyle="bold"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"/>
-            </LinearLayout>
+                    <TextView
+                        android:text="História"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:textColor="#343A40"
+                        android:layout_marginStart="16dp"
+                        android:layout_weight="1"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"/>
 
-            <LinearLayout
+                    <TextView
+                        android:id="@+id/txtHistoriaProgress"
+                        android:text="0%"
+                        android:textColor="#1E88E5"
+                        android:textStyle="bold"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
                 android:id="@+id/cardPortugues"
-                android:orientation="horizontal"
-                android:padding="10dp"
                 android:layout_width="match_parent"
-                android:layout_height="wrap_content">
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="12dp"
+                app:cardElevation="2dp"
+                app:cardUseCompatPadding="true">
 
-                <ImageView
-                    android:src="@android:drawable/ic_menu_agenda"
-                    android:layout_width="40dp"
-                    android:layout_height="40dp"/>
+                <LinearLayout
+                    android:orientation="horizontal"
+                    android:padding="16dp"
+                    android:gravity="center_vertical"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
 
-                <TextView
-                    android:text="Português"
-                    android:textSize="18sp"
-                    android:layout_marginStart="10dp"
-                    android:layout_weight="1"
-                    android:layout_width="0dp"
-                    android:layout_height="wrap_content"/>
+                    <ImageView
+                        android:src="@android:drawable/ic_menu_agenda"
+                        app:tint="#43A047"
+                        android:layout_width="32dp"
+                        android:layout_height="32dp"/>
 
-                <TextView
-                    android:id="@+id/txtPortuguesProgress"
-                    android:text="0%"
-                    android:textStyle="bold"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"/>
-            </LinearLayout>
+                    <TextView
+                        android:text="Português"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:textColor="#343A40"
+                        android:layout_marginStart="16dp"
+                        android:layout_weight="1"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"/>
+
+                    <TextView
+                        android:id="@+id/txtPortuguesProgress"
+                        android:text="0%"
+                        android:textColor="#43A047"
+                        android:textStyle="bold"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
 
         </LinearLayout>
     </ScrollView>
-
 </LinearLayout>
