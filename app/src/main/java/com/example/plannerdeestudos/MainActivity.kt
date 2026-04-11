@@ -36,6 +36,10 @@ class MainActivity : AppCompatActivity() {
         binding.btnHistoria.setOnClickListener {
             abrirMateria("História")
         }
+
+        binding.btnPortugues.setOnClickListener {
+            abrirMateria("Português")
+        }
     }
 
     private fun abrirMateria(nome: String) {

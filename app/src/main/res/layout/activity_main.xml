@@ -54,6 +54,18 @@
                 android:textColor="#495057"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"/>
+
+            <Button
+                android:id="@+id/btnPortugues"
+                android:text="Português"
+                style="@style/Widget.MaterialComponents.Button.TextButton"
+                android:backgroundTint="#E9ECEF"
+                android:textColor="#495057"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                />
+
         </LinearLayout>
     </HorizontalScrollView>
 
