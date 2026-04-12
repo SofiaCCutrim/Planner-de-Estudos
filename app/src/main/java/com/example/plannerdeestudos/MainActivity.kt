@@ -28,6 +28,22 @@ class MainActivity : AppCompatActivity() {
             abrirMateria("Português")
         }
 
+        binding.cardGeografia.setOnClickListener {
+            abrirMateria("Geografia")
+        }
+
+        binding.cardFisica.setOnClickListener {
+            abrirMateria("Física")
+        }
+
+        binding.cardQuimica.setOnClickListener {
+            abrirMateria("Química")
+        }
+
+        binding.cardBiologia.setOnClickListener {
+            abrirMateria("Biologia")
+        }
+
         // Botões da barra horizontal
         binding.btnMatematica.setOnClickListener {
             abrirMateria("Matemática")
@@ -39,6 +55,22 @@ class MainActivity : AppCompatActivity() {
 
         binding.btnPortugues.setOnClickListener {
             abrirMateria("Português")
+        }
+
+        binding.btnGeografia.setOnClickListener {
+            abrirMateria("Geografia")
+        }
+
+        binding.btnFisica.setOnClickListener {
+            abrirMateria("Física")
+        }
+
+        binding.btnQuimica.setOnClickListener {
+            abrirMateria("Química")
+        }
+
+        binding.btnBiologia.setOnClickListener {
+            abrirMateria("Biologia")
         }
     }
 
@@ -65,7 +97,7 @@ class MainActivity : AppCompatActivity() {
     private fun mudarCor(textView: android.widget.TextView, progresso: Int) {
         when {
             progresso == 100 -> textView.setTextColor(android.graphics.Color.GREEN)
-            progresso >= 50 -> textView.setTextColor(android.graphics.Color.YELLOW)
+            progresso >= 50 -> textView.setTextColor(android.graphics.Color.MAGENTA)
             else -> textView.setTextColor(android.graphics.Color.RED)
         }
     }
@@ -76,14 +108,25 @@ class MainActivity : AppCompatActivity() {
         val progMat = calcularProgresso("Matemática")
         val progHist = calcularProgresso("História")
         val progPort = calcularProgresso("Português")
+        val progGeo = calcularProgresso("Geografia")
+        val progFis = calcularProgresso("Física")
+        val progQui = calcularProgresso("Química")
+        val progBio = calcularProgresso("Biologia")
 
         binding.txtMatematicaProgress.text = "$progMat%"
         binding.txtHistoriaProgress.text = "$progHist%"
         binding.txtPortuguesProgress.text = "$progPort%"
+        binding.txtGeografiaProgress.text = "$progGeo%"
+        binding.txtFisicaProgress.text = "$progFis%"
+        binding.txtQuimicaProgress.text = "$progQui%"
+        binding.txtBiologiaProgress.text = "$progBio%"
 
-        // 🔥 EXTRA (CORES)
         mudarCor(binding.txtMatematicaProgress, progMat)
         mudarCor(binding.txtHistoriaProgress, progHist)
         mudarCor(binding.txtPortuguesProgress, progPort)
+        mudarCor(binding.txtGeografiaProgress, progGeo)
+        mudarCor(binding.txtFisicaProgress, progFis)
+        mudarCor(binding.txtQuimicaProgress, progQui)
+        mudarCor(binding.txtBiologiaProgress, progBio)
     }
 }

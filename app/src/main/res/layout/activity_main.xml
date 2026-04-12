@@ -66,12 +66,52 @@
                 android:layout_marginStart="10dp"
                 />
 
+            <Button
+                android:id="@+id/btnGeografia"
+                android:text="Geografia"
+                style="@style/Widget.MaterialComponents.Button.TextButton"
+                android:backgroundTint="#E9ECEF"
+                android:textColor="#495057"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"/>
+
+            <Button
+                android:id="@+id/btnFisica"
+                android:text="Física"
+                style="@style/Widget.MaterialComponents.Button.TextButton"
+                android:backgroundTint="#E9ECEF"
+                android:textColor="#495057"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"/>
+
+            <Button
+                android:id="@+id/btnQuimica"
+                android:text="Química"
+                style="@style/Widget.MaterialComponents.Button.TextButton"
+                android:backgroundTint="#E9ECEF"
+                android:textColor="#495057"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"/>
+
+            <Button
+                android:id="@+id/btnBiologia"
+                android:text="Biologia"
+                style="@style/Widget.MaterialComponents.Button.TextButton"
+                android:backgroundTint="#E9ECEF"
+                android:textColor="#495057"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"/>
+
         </LinearLayout>
     </HorizontalScrollView>
 
     <ScrollView
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"
+        android:layout_height="250dp"
         android:layout_marginTop="16dp"
         android:scrollbars="none">
 
@@ -199,6 +239,174 @@
                         android:id="@+id/txtPortuguesProgress"
                         android:text="0%"
                         android:textColor="#43A047"
+                        android:textStyle="bold"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardGeografia"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="12dp"
+                app:cardElevation="2dp"
+                app:cardUseCompatPadding="true"
+                android:layout_marginTop="8dp">
+
+                <LinearLayout
+                    android:orientation="horizontal"
+                    android:padding="16dp"
+                    android:gravity="center_vertical"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <ImageView
+                        android:src="@android:drawable/ic_menu_mapmode"
+                        app:tint="#FF9800"
+                        android:layout_width="32dp"
+                        android:layout_height="32dp"/>
+
+                    <TextView
+                        android:text="Geografia"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:textColor="#343A40"
+                        android:layout_marginStart="16dp"
+                        android:layout_weight="1"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"/>
+
+                    <TextView
+                        android:id="@+id/txtGeografiaProgress"
+                        android:text="0%"
+                        android:textColor="#FF9800"
+                        android:textStyle="bold"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardFisica"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="12dp"
+                app:cardElevation="2dp"
+                app:cardUseCompatPadding="true"
+                android:layout_marginTop="8dp">
+
+                <LinearLayout
+                    android:orientation="horizontal"
+                    android:padding="16dp"
+                    android:gravity="center_vertical"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <ImageView
+                        android:src="@android:drawable/ic_menu_compass"
+                        app:tint="#F44336"
+                        android:layout_width="32dp"
+                        android:layout_height="32dp"/>
+
+                    <TextView
+                        android:text="Física"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:textColor="#343A40"
+                        android:layout_marginStart="16dp"
+                        android:layout_weight="1"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"/>
+
+                    <TextView
+                        android:id="@+id/txtFisicaProgress"
+                        android:text="0%"
+                        android:textColor="#F44336"
+                        android:textStyle="bold"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardQuimica"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="12dp"
+                app:cardElevation="2dp"
+                app:cardUseCompatPadding="true"
+                android:layout_marginTop="8dp">
+
+                <LinearLayout
+                    android:orientation="horizontal"
+                    android:padding="16dp"
+                    android:gravity="center_vertical"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <ImageView
+                        android:src="@android:drawable/ic_menu_manage"
+                        app:tint="#9C27B0"
+                        android:layout_width="32dp"
+                        android:layout_height="32dp"/>
+
+                    <TextView
+                        android:text="Química"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:textColor="#343A40"
+                        android:layout_marginStart="16dp"
+                        android:layout_weight="1"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"/>
+
+                    <TextView
+                        android:id="@+id/txtQuimicaProgress"
+                        android:text="0%"
+                        android:textColor="#9C27B0"
+                        android:textStyle="bold"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardBiologia"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="12dp"
+                app:cardElevation="2dp"
+                app:cardUseCompatPadding="true"
+                android:layout_marginTop="8dp">
+
+                <LinearLayout
+                    android:orientation="horizontal"
+                    android:padding="16dp"
+                    android:gravity="center_vertical"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <ImageView
+                        android:src="@android:drawable/ic_menu_gallery"
+                        app:tint="#4CAF50"
+                        android:layout_width="32dp"
+                        android:layout_height="32dp"/>
+
+                    <TextView
+                        android:text="Biologia"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:textColor="#343A40"
+                        android:layout_marginStart="16dp"
+                        android:layout_weight="1"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"/>
+
+                    <TextView
+                        android:id="@+id/txtBiologiaProgress"
+                        android:text="0%"
+                        android:textColor="#4CAF50"
                         android:textStyle="bold"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"/>
